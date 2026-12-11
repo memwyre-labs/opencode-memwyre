@@ -1,0 +1,40 @@
+{
+  "name": "@memwyre/opencode-plugin",
+  "version": "1.1.0",
+  "description": "Official OpenCode plugin for Memwyre persistent memory, system prompt context injection, custom tools, and redacted session capture.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "plugin",
+    "memwyre",
+    "memory",
+    "mcp",
+    "context"
+  ],
+  "author": "Memwyre <support@memwyre.tech>",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/memwyre-labs/opencode-memwyre.git"
+  },
+  "peerDependencies": {
+    "@opencode-ai/plugin": ">=0.1.0"
+  },
+  "peerDependenciesMeta": {
+    "@opencode-ai/plugin": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
